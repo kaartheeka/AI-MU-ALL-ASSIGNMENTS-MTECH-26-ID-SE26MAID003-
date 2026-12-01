@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:uni="http://example.org/university#"
+>
+  <rdf:Description rdf:about="http://example.org/university#Ravi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Student"/>
+    <uni:ENROLLED_IN rdf:resource="http://example.org/university#Machine_Learning"/>
+    <uni:GUIDED_BY rdf:resource="http://example.org/university#Professor_A"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Computer_Networks">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Course"/>
+    <uni:OFFERED_BY rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Computer_Science">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Priya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Student"/>
+    <uni:ENROLLED_IN rdf:resource="http://example.org/university#Data_Science"/>
+    <uni:GUIDED_BY rdf:resource="http://example.org/university#Professor_B"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Professor_A">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Professor"/>
+    <uni:TEACHES rdf:resource="http://example.org/university#Artificial_Intelligence"/>
+    <uni:TEACHES rdf:resource="http://example.org/university#Machine_Learning"/>
+    <uni:RESEARCHES rdf:resource="http://example.org/university#Deep_Learning"/>
+    <uni:RESEARCHES rdf:resource="http://example.org/university#Computer_Vision"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#OFFERED_BY">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Course"/>
+    <rdfs:range rdf:resource="http://example.org/university#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Anu">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Student"/>
+    <uni:ENROLLED_IN rdf:resource="http://example.org/university#Artificial_Intelligence"/>
+    <uni:GUIDED_BY rdf:resource="http://example.org/university#Professor_A"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Machine_Learning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Course"/>
+    <uni:OFFERED_BY rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Rahul">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Student"/>
+    <uni:ENROLLED_IN rdf:resource="http://example.org/university#Computer_Networks"/>
+    <uni:GUIDED_BY rdf:resource="http://example.org/university#Professor_B"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Data_Science">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Course"/>
+    <uni:OFFERED_BY rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/university#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Deep_Learning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#ResearchArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#GUIDED_BY">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Student"/>
+    <rdfs:range rdf:resource="http://example.org/university#Professor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Professor_B">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Professor"/>
+    <uni:TEACHES rdf:resource="http://example.org/university#Data_Science"/>
+    <uni:TEACHES rdf:resource="http://example.org/university#Computer_Networks"/>
+    <uni:RESEARCHES rdf:resource="http://example.org/university#Natural_Language_Processing"/>
+    <uni:BELONGS_TO rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#ResearchArea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#ENROLLED_IN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Student"/>
+    <rdfs:range rdf:resource="http://example.org/university#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Computer_Vision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#ResearchArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#RESEARCHES">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Professor"/>
+    <rdfs:range rdf:resource="http://example.org/university#ResearchArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Natural_Language_Processing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#ResearchArea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#UniversityOntology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#BELONGS_TO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Person"/>
+    <rdfs:range rdf:resource="http://example.org/university#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Artificial_Intelligence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/university#Course"/>
+    <uni:OFFERED_BY rdf:resource="http://example.org/university#Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/university#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#TEACHES">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/university#Professor"/>
+    <rdfs:range rdf:resource="http://example.org/university#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/university#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>

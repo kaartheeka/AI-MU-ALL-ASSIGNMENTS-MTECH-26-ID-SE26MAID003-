@@ -1,0 +1,15 @@
+Id,Label,Category
+Anu,Anu,Student
+Ravi,Ravi,Student
+Priya,Priya,Student
+Rahul,Rahul,Student
+Professor_A,Professor A,Professor
+Professor_B,Professor B,Professor
+Artificial_Intelligence,Artificial Intelligence,Course
+Machine_Learning,Machine Learning,Course
+Data_Science,Data Science,Course
+Computer_Networks,Computer Networks,Course
+Computer_Science,Computer Science,Department
+Deep_Learning,Deep Learning,ResearchArea
+Computer_Vision,Computer Vision,ResearchArea
+Natural_Language_Processing,Natural Language Processing,ResearchArea
